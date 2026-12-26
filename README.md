@@ -1,3 +1,5 @@
+NOTE: This whole project was vibe coded and custom made for my media server environment. It may or may not be suitable for yours.
+
 # Seerr-Gate
 
 Hides Seerr behind a "server is full" splash page when the library disk is low on free space.
